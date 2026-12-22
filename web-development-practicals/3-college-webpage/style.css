@@ -1,0 +1,9 @@
+body{margin:0;font-family:Verdana,sans-serif;background:#eef3f8;color:#1c2b3a}
+header{background:#123c69;color:#fff;padding:24px;text-align:center;font-family:Georgia,serif}
+nav{background:#f2b134;padding:12px;text-align:center}
+nav a{color:#1c2b3a;text-decoration:none;padding:8px 18px;border-radius:4px}
+nav a:hover{background:#123c69;color:#fff}
+main{max-width:800px;margin:auto;padding:24px;text-align:center}
+.welcome{font-size:18px;background:#fff;border-left:6px solid #f2b134;padding:18px}
+.courses{display:flex;gap:16px;flex-wrap:wrap}
+.courses div{flex:1;min-width:150px;background:#fff;border:2px solid #123c69;border-radius:8px;padding:32px;font-weight:bold}
